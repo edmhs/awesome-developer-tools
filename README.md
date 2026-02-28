@@ -313,6 +313,8 @@ Static analysis tools, linters, and formatters that enforce coding standards, de
 
 ## API Development & Testing
 
+- **[Spiderhash](https://spiderhash.io/)** - Webhook debugging and request inspection tool for testing API callbacks and integrations.
+
 
 Tools for designing, building, testing, and documenting APIs including REST, GraphQL, and other web service interfaces.
 
